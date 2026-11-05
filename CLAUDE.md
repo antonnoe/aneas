@@ -28,3 +28,5 @@ Trigger: Anton typt "Aneas" in een sessie op deze repo. Lees dit bestand en vat 
 ## Werkafspraken
 - Model noemen: Sonnet voor bouw, Opus of Fable alleen voor architectuur, audit en beveiligingscontrole (uploads, CMS-rechten).
 - Antwoorden zakelijk, Nederlands, geen lange streepjes, niet "ecosysteem" maar "netwerk van platforms".
+
+Laatst nagelopen: 5 november 2026
